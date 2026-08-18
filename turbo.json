@@ -1,5 +1,6 @@
 {
   "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": ["eslint.config.mjs"],
   "globalEnv": [
     "NODE_ENV",
     "EXPO_PUBLIC_SUPABASE_URL",
