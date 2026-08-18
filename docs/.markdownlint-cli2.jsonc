@@ -1,0 +1,7 @@
+{
+  "config": {
+    // Tables intentionally keep descriptive text on one row.
+    "MD013": false,
+    "MD060": false
+  }
+}
